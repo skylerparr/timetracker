@@ -1,0 +1,66 @@
+.duration {
+  font-variant-numeric: tabular-nums;
+  font-family: var(--mono);
+}
+
+.live {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.dot {
+  display: inline-block;
+  flex: none;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 50%;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.badge .dot {
+  width: 0.5rem;
+  height: 0.5rem;
+}
+
+.open .dot {
+  background: var(--success);
+}
+
+.connecting .dot {
+  background: var(--warning);
+}
+
+.closed {
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+.closed .dot {
+  background: var(--danger);
+}
+
+.range {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.range select {
+  width: auto;
+}
+
+.range input {
+  width: 10.5rem;
+}

@@ -1,0 +1,139 @@
+.timerBar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.running {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--surface-sunken);
+}
+
+.runningInfo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 14rem;
+}
+
+.runningLabel {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.bigClock {
+  font-size: 1.9rem;
+}
+
+.startForm {
+  display: grid;
+  grid-template-columns: minmax(12rem, 1.2fr) minmax(10rem, 1.5fr) minmax(10rem, 1fr) auto;
+  gap: 0.6rem;
+  align-items: stretch;
+}
+
+.taskSelect,
+.notes,
+.tags {
+  height: 100%;
+}
+
+.muted {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.days {
+  display: flex;
+  flex-direction: column;
+}
+
+.day + .day {
+  border-top: 1px solid var(--border);
+}
+
+.dayHeader {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 1rem;
+  background: var(--surface-sunken);
+}
+
+.dayHeader h3 {
+  font-size: 0.9rem;
+}
+
+.entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: 1fr auto 5.5rem auto;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.entry:hover {
+  background: var(--surface-hover);
+}
+
+.entryTask {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-width: 0;
+}
+
+.entryTask > span:first-child {
+  margin-top: 0.35rem;
+}
+
+.entryNotes {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.entryActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.duration {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+@media (max-width: 820px) {
+  .startForm {
+    grid-template-columns: 1fr;
+  }
+
+  .entry {
+    grid-template-columns: 1fr auto;
+  }
+}
